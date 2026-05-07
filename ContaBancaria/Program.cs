@@ -1,0 +1,1 @@
+﻿new ContaBancaria.Menu().Iniciar();
