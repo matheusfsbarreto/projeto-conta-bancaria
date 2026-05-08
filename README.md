@@ -1,6 +1,7 @@
 # 🏦 Projeto Conta Bancária C#
 
-Sistema bancário simples desenvolvido em C# com foco na aplicação dos conceitos de **Orientação a Objetos** 
+Sistema bancário simples desenvolvido em C# com foco na aplicação dos conceitos de **Orientação a Objetos**.
+
 Projeto desenvolvido durante o programa **Acelera Maker - Montreal**.
 
 ---
